@@ -785,6 +785,7 @@ int-blog.miro.com
 int.experimentation-evaluator.eu01.miro.com
 int.miro.com
 integrations-internal.miro.com
+integrations.au01.miro.com
 integrations.miro.com
 integrations.us.miro.com
 internal.experimentation-evaluator.eu01.miro.com
