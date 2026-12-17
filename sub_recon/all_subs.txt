@@ -622,6 +622,7 @@ encore.miro.com
 eng.miro.com
 engineering.miro.com
 engineering9.miro.com
+enterprise.miro.com
 enterpriseadvocates.miro.com
 enterpriseadvocates3.miro.com
 es.miro.com
@@ -786,8 +787,10 @@ int.experimentation-evaluator.eu01.miro.com
 int.miro.com
 integrations-internal.miro.com
 integrations.au01.miro.com
+integrations.eu01.miro.com
 integrations.miro.com
 integrations.us.miro.com
+integrations.us01.miro.com
 internal.experimentation-evaluator.eu01.miro.com
 ipmdemo.miro.com
 jenkins.help.miro.com
@@ -1014,6 +1017,7 @@ r.jp01.miro.com
 r.miro.com
 r.us.miro.com
 r.us01.miro.com
+r01.a01.miro.com
 r01.au01.miro.com
 r01.eu01.miro.com
 r01.eu02.miro.com
@@ -1021,6 +1025,9 @@ r01.jp01.miro.com
 r01.miro.com
 r01.us.miro.com
 r01.us01.miro.com
+r02.au01.miro.com
+r02.eu01.miro.com
+r02.us01.miro.com
 rc.meet.miro.com
 rco.meet.miro.com
 redirect.farfetch.com
@@ -1191,6 +1198,7 @@ webdisk.miro.com
 webdisk9.miro.com
 webmail.help.miro.com
 webmail.miro.com
+website-public.svc.miro.com
 wiki.farfetch.com
 wildcard.apse2.media.av.miro.com
 wildcard.apse4.media.av.miro.com
