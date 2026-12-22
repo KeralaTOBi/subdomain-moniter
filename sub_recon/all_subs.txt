@@ -1215,6 +1215,7 @@ wildcard.usea2.media.av.miro.com
 wildcard.uswe2.media.av.miro.com
 wildcard.uswe2.media.stage.av.miro.com
 wmail.farfetch.com
+workspace-domain.miro.com
 ww.miro.com
 ww1.click.miro.com
 ww1.eu01.miro.com
